@@ -1,0 +1,19 @@
+{
+    "version":"1.0.0",
+    "sections": {
+        "main": [
+            {
+                "play":{
+                    "url": "say:Hello from The Coding Club! I will be now connecting you to our main line. Have a great day!"
+                }
+                
+            },
+            {
+                "connect":{
+                    "to": "+19125893385"
+                }
+            }
+            
+        ]
+    }
+}
